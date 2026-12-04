@@ -97,6 +97,6 @@ Ask questions about a CSV in plain language. It loads the file into SQLite, pull
   <img alt="MLflow" src="https://img.shields.io/badge/MLflow-242236?style=flat-square&logo=mlflow&logoColor=white">
   <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-242236?style=flat-square&logo=langchain&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-242236?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-242236?style=flat-square&logo=powerbi&logoColor=white">
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-242236?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjMiIHk9IjEyIiB3aWR0aD0iNC41IiBoZWlnaHQ9IjkiIHJ4PSIxLjIiLz48cmVjdCB4PSI5Ljc1IiB5PSI3IiB3aWR0aD0iNC41IiBoZWlnaHQ9IjE0IiByeD0iMS4yIi8%2BPHJlY3QgeD0iMTYuNSIgeT0iMyIgd2lkdGg9IjQuNSIgaGVpZ2h0PSIxOCIgcng9IjEuMiIvPjwvc3ZnPg%3D%3D">
   <img alt="Git" src="https://img.shields.io/badge/Git-242236?style=flat-square&logo=git&logoColor=white">
 </p>
