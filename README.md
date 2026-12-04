@@ -42,6 +42,16 @@ I study Economics at Chulalongkorn University (GPA 3.44, graduating November 202
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+#### 🏪 [Store Sales Forecasting](https://github.com/chetsada-phu/store-sales-time-series-forecasting) <sub>· newest</sub>
+A 16-day forecast for 1,782 store-product series (54 stores × 33 families, about 3 million rows) from the Kaggle Favorita competition. I tested on three rolling 2017 origins and kept a fourth as a hold-out that no decision touched. Recursive LightGBM scored RMSLE **0.3806** on that hold-out, against **0.4281** for a seasonal-naive baseline and **0.3929** for per-series Ridge. On Kaggle it scored **0.39653** on the public leaderboard. The gain over the baseline was smaller on the hold-out than in cross-validation, so the CV numbers run a little optimistic.
+
+<sub>Python · pandas · LightGBM · Ridge · temporal validation</sub>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 📉 [USD/THB Forecasting](https://github.com/chetsada-phu/usd-thb-forecasting)
