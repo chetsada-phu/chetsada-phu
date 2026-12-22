@@ -73,9 +73,9 @@ Six approaches, eight expanding-window validation periods, 913,000 sales records
 <td width="50%" valign="top">
 
 #### 🛡️ [Payment Fraud Risk Modeling](https://github.com/chetsada-phu/payment-fraud-decisioning)
-A fraud-risk pipeline on 5,948 synthetic transactions with chronological splits. XGBoost reached test AP **0.172** against **0.009** for rules, though the test set held only 10 fraud cases. Includes decision thresholds, reason codes and FastAPI scoring.
+A fraud decisioning pipeline on IEEE-CIS card-not-present payments, served with FastAPI as approve, review or decline with reason codes. The served LightGBM model reached test PR-AUC **0.215** (95% CI 0.193 to 0.240), against **0.034** for random ranking. A research-only model reached 0.512, but it uses vendor columns whose timing cannot be verified. Costs are simulated, and this is not production-ready.
 
-<sub>Python · scikit-learn · XGBoost · FastAPI</sub>
+<sub>Python · LightGBM · scikit-learn · FastAPI</sub>
 
 </td>
 <td width="50%" valign="top">
