@@ -13,26 +13,27 @@
 I study Economics at Chulalongkorn University (GPA 3.44, graduating November 2027). I analyze data, build and evaluate models, and develop AI applications that support practical decisions. Right now I'm looking for a **Data Science internship** in forecasting, risk modeling or applied ML.
 
 - 💼 AI/ML Engineer Intern at **KBTG**, May to July 2026, building agentic workflows on Databricks
-- 🏆 First place in three team hackathons (DOH, PTT Spark Hack and CUNEX)
+- 🏆 First place in three team hackathons (DOH, PTT Spark Hack and CUNEX), and 6th of 102 at Aihack Thailand 2026
 - 📈 Most of my projects pit a model against a simple baseline on time-ordered splits. I also write down what the numbers don't prove.
 
 ---
 
-### 🏆 Hackathon wins
+### 🏆 Hackathons
 
 | | Project | What I worked on | Result |
 |:-:|---|---|---|
+| 🏅 | **HaiChatGenMa**<br><sub>Aihack Thailand 2026 · Dec 2026</sub> | Led a five-person team predicting 24-month loan default | **6th of 102**, 0.7665 private AUC, Top 10 AUC prize |
 | 🥇 | **CMISSION**<br><sub>DOH Hackathon 2026 · Jul 2026</sub> | YOLO11n black-smoke detection for vehicle emissions | **0.763** test mAP@0.5 on 3,173 images |
 | 🥇 | **CatMium**<br><sub>PTT Spark Hack 2025 · Jan 2026</sub> | Engine-sound classification from spectrograms | **93.29%** accuracy, 1,500+ samples |
-| 🥇 | **C-Canteen**<br><sub>CUNEX Hackathon (Chula × KBTG) · Apr 2025</sub> | YOLOv8 seat-occupancy detection from canteen CCTV | 31-table pilot scope |
+| 🥇 | **C-Canteen**<br><sub>CUNEX Hackathon (Chula × KBTG) · Apr 2025</sub> | YOLOv8x-seg seat-occupancy detection from canteen CCTV | 31-table pilot scope |
 
 <details>
 <summary><b>Project notes and limits</b> (click to open)</summary>
 <br>
 
 - **CMISSION:** 3,173 images, 122 FPS on an NVIDIA T4 in the documented setup. The CCTV, microphone-array and edge-hardware screening system was a proposal. It was not deployed.
-- **CatMium:** engine audio came from field research with Toyota K. Motors. I used peak detection, RMS windows and Librosa to cut five-second spectrogram samples. The 93.29% comes from a source-recording split in a quiet service-bay proof of concept, so it isn't a validated production diagnostic.
-- **C-Canteen:** YOLOv8 instance segmentation with focus-point logic to estimate which of 31 tables were free.
+- **CatMium:** engine audio came from field research with Toyota K. Motors. I used peak detection, RMS windows and Librosa to cut five-second spectrogram samples. The 93.29% comes from a source-recording split in a quiet service-bay proof of concept, so it isn't a validated production diagnostic. A later Audio Spectrogram Transformer detected 86% of induced faults with 8% false alarms on 111 screenings from unseen cars. That is a different model and test, so the two numbers can't be compared.
+- **C-Canteen:** YOLOv8x-seg with focus-point logic estimated which of 31 tables were free, using 3 CCTV cameras. After the competition I fine-tuned YOLOv8s-seg with a time-based split, raising mask mAP@0.5 from 0.71 to 0.92 (headcount MAE 2.4 people per image on 14 held-out images).
 
 </details>
 
@@ -44,10 +45,10 @@ I study Economics at Chulalongkorn University (GPA 3.44, graduating November 202
 <tr>
 <td colspan="2" valign="top">
 
-#### 🏪 [Store Sales Forecasting](https://github.com/chetsada-phu/store-sales-time-series-forecasting) <sub>· newest</sub>
-A 16-day forecast for 1,782 store-product series (54 stores × 33 families, about 3 million rows) from the Kaggle Favorita competition. I tested on three rolling 2017 origins and kept a fourth as a hold-out that no decision touched. Recursive LightGBM scored RMSLE **0.3806** on that hold-out, against **0.4281** for a seasonal-naive baseline and **0.3929** for per-series Ridge. On Kaggle it scored **0.39653** on the public leaderboard. The gain over the baseline was smaller on the hold-out than in cross-validation, so the CV numbers run a little optimistic.
+#### 🏪 [Store Sales Forecasting](https://github.com/chetsada-phu/store-sales-time-series-forecasting)
+A 16-day forecast for 1,782 store-product series (54 stores × 33 families, about 3 million rows) from the Kaggle Favorita competition. I tested on three rolling 2017 origins and kept a fourth as a hold-out scored once. Recursive LightGBM scored RMSLE **0.3806** on that hold-out, against **0.4281** for a seasonal-naive baseline. A blend with 30% Chronos-2 scored **0.3845** on the public leaderboard, against 0.39653 for LightGBM alone.
 
-<sub>Python · pandas · LightGBM · Ridge · temporal validation</sub>
+<sub>Python · LightGBM · Chronos-2 · scikit-learn</sub>
 
 </td>
 </tr>
@@ -55,9 +56,9 @@ A 16-day forecast for 1,782 store-product series (54 stores × 33 families, abou
 <td width="50%" valign="top">
 
 #### 📉 [USD/THB Forecasting](https://github.com/chetsada-phu/usd-thb-forecasting)
-I compared seven models with rolling evaluation: Random Walk, XGBoost, RNN, LSTM, Transformer, Chronos and TimesFM. The RNN won on validation, then lost to Random Walk on test (RMSE **0.1293 vs 0.1258** over 85 forecasts).
+I tested whether statistical, machine learning and neural models can forecast the rate 1, 5 and 20 trading days ahead better than assuming no change. All 21 model and horizon comparisons had a higher RMSE than Random Walk on 438 holdout days.
 
-<sub>Python · PyTorch · XGBoost · Hugging Face</sub>
+<sub>Python · PyTorch · XGBoost · statsmodels</sub>
 
 </td>
 <td width="50%" valign="top">
