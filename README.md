@@ -25,7 +25,7 @@ I'm an Economics student working across Data Science, Machine Learning and Appli
 | 🏅 | **HaiChatGenMa**<br><sub>Aihack Thailand 2026 · Dec 2026</sub> | Led a five-person team predicting 24-month loan default | **6th of 102**, 0.7665 private AUC, Top 10 AUC prize |
 | 🥇 | **CMISSION**<br><sub>DOH Hackathon 2026 · Jul 2026</sub> | YOLO11n black-smoke detection for vehicle emissions | **0.763** test mAP@0.5 on 3,173 images |
 | 🥇 | **CatMium**<br><sub>PTT Spark Hack 2025 · Jan 2026</sub> | YOLO-based engine-sound classification from spectrograms | **93.29%** accuracy, 1,500+ samples |
-| 🥇 | **C-Canteen**<br><sub>CUNEX Hackathon (Chula × KBTG) · Apr 2025</sub> | YOLOv8x-seg seat-occupancy detection from canteen CCTV | 31-table pilot scope |
+| 🥇 | **C-Canteen**<br><sub>CUNEX Hackathon (Chula × KBTG) · Apr 2025</sub> | YOLOv8x-seg seat-occupancy detection from canteen CCTV | **0.92** mask mAP@0.5 (fine-tuned YOLOv8s-seg), 31-table pilot |
 
 <details>
 <summary><b>Project notes and limits</b> (click to open)</summary>
