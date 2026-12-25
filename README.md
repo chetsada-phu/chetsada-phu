@@ -10,7 +10,7 @@
 
 ### Hi, I'm Jayda 👋
 
-I'm an Economics student working across Data Science, Machine Learning and Applied AI. I like working with data, whether it's numbers, images or sound, and building models that help people make practical decisions. I study at Chulalongkorn University (GPA 3.44, graduating November 2027). Right now I'm looking for a **Data Science internship** in forecasting, risk modeling or applied ML.
+I'm an Economics student working across Data Science, Machine Learning and Applied AI. I like working with data, whether it's numbers, images or sound, and building models that help people make practical decisions. I study at Chulalongkorn University (GPA 3.49, graduating November 2027). Right now I'm looking for a **Data Science internship** in forecasting, risk modeling or applied ML.
 
 - 💼 AI/ML Engineer Intern at **KBTG**, May to July 2026, building agentic workflows on Databricks
 - 🏆 First place in three team hackathons (DOH, PTT Spark Hack and CUNEX), and 6th of 102 at Aihack Thailand 2026
