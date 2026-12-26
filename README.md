@@ -61,6 +61,16 @@ A default risk scorecard and a LightGBM challenger on Kaggle's Home Credit data,
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+
+#### 🎬 [Dooeek Movie Recommender](https://dooeek.vercel.app)
+Name a movie you like and get ten more, built on MovieLens 32M and served with FastAPI. A weighted hybrid scored best (test NDCG@10 **0.123**, against **0.094** for most popular), but it put The Shawshank Redemption in 95% of its lists. For MovieLens films the live site uses item-item cosine instead. Its lists cover 5,370 different movies against the hybrid's 1,626, but it scores 0.084, below most popular. Thai and other added films get content-based lists that these scores do not cover.
+
+<sub>Python · FastAPI · Recommender systems</sub>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 🏪 [Store Sales Forecasting](https://github.com/chetsada-phu/store-sales-time-series-forecasting)
